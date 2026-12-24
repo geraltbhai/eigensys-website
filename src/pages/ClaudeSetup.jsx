@@ -422,7 +422,8 @@ function Demo() {
                 Download the demo (zip, {offer.demoZipSize})
               </a>
               <p className="mt-2 text-[0.78rem] leading-relaxed text-ash">
-                The skill, the scripts, the made-up data, 23 tests of the checker and the 9 cases it misses or wrongly rejects.
+                The skill, the scripts, the made-up data, 23 tests of the checker and the 9 cases it misses or wrongly
+                rejects.
               </p>
             </Reveal>
           </div>
