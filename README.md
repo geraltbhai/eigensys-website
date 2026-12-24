@@ -30,16 +30,17 @@ npm run preview    # serve the production build locally
 
 The build output is a folder of static files. Build command `npm run build`, output directory `dist`.
 
-**Cloudflare Pages (free, and its terms don't restrict commercial use):**
+**Cloudflare Pages (live host, free plan; no ban on commercial use found in its terms):**
 
 1. Push this repository to GitHub.
 2. Cloudflare dashboard → **Workers & Pages → Create → Pages → Connect to Git**.
-3. Framework preset **Vite**, build command `npm run build`, output directory `dist`.
-4. Deploy. Every push to `main` rebuilds.
+3. Framework preset **Vite**, build command `npm run build`, output directory `dist`,
+   environment variable `NODE_VERSION=22` (Vite 8 needs Node 20.19+).
+4. Deploy. Every push to `main` rebuilds. `public/_headers` sets long-cache headers for hashed assets.
 
-**Vercel:** import the repo at vercel.com → Add New → Project; the Vite defaults are correct.
-Note that Vercel's free Hobby plan is for non-commercial personal use only — an agency site needs Pro.
-`vercel.json` in this repo sets long-cache headers for hashed assets; Cloudflare handles that itself.
+**Vercel:** the old `eigensys-website.vercel.app` project now only redirects to the Pages site
+(`vercel.json`). Vercel's free Hobby plan is for non-commercial personal use only, so an agency site
+there needs Pro.
 
 **Custom domain:** add it in your host's dashboard and follow the DNS instructions, then update the
 domain in the places listed below.

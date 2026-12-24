@@ -13,7 +13,7 @@ export const site = {
   tagline: 'AI × Data × Software',
   // Vercel deployment URL, used for cold outreach. Swap for eigensys.dev (or your real
   // domain) once it's connected — also update index.html, public/robots.txt, public/sitemap.xml
-  domain: 'eigensys-website.vercel.app',
+  domain: 'eigensys-website.pages.dev',
 
   // The name, for the About section.
   etymology: {
