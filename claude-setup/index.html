@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Claude setup for one weekly task — EigenSys</title>
+    <meta
+      name="description"
+      content="For small agencies already paying for Claude: we turn one weekly task into one Claude command that does it the same way every time, with the numbers checked by code. $150 for the first two clients."
+    />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)" />
+    <meta name="author" content="EigenSys" />
+    <meta name="robots" content="index, follow" />
+    <!-- Currently the Vercel deployment URL, used for cold outreach. Swap for eigensys.dev
+         (or your real domain) in the four places below once it's connected. -->
+    <link rel="canonical" href="https://eigensys-website.vercel.app/claude-setup/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph / social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="EigenSys" />
+    <meta property="og:title" content="One weekly task, turned into one Claude command — EigenSys" />
+    <meta
+      property="og:description"
+      content="For small agencies already on Claude: one tested skill for one weekly task, with every number checked by code. See the demo on a made-up client."
+    />
+    <meta property="og:url" content="https://eigensys-website.vercel.app/claude-setup/" />
+    <meta property="og:image" content="https://eigensys-website.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="One weekly task, turned into one Claude command — EigenSys" />
+    <meta
+      name="twitter:description"
+      content="One tested Claude skill for one weekly task, with every number checked by code."
+    />
+    <meta name="twitter:image" content="https://eigensys-website.vercel.app/og-image.png" />
+
+    <!-- Fonts (Geist, Geist Mono) are self-hosted via @fontsource-variable — see src/main.jsx -->
+
+
+    <script>
+      // Set the theme before first paint so there is no flash of the wrong one.
+      try {
+        var stored = localStorage.getItem('eigensys-theme')
+        var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      } catch (e) {
+        /* storage blocked — the CSS media query still handles it */
+      }
+    </script>
+  </head>
+  <body>
+    <noscript
+      >EigenSys turns one weekly task into one Claude command, with the numbers checked by code. Contact us through the form on this page.</noscript
+    >
+    <div id="root"></div>
+    <script type="module" src="/src/claude-setup-main.jsx"></script>
+  </body>
+</html>

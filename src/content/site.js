@@ -45,6 +45,7 @@ export const nav = [
   { label: 'Approach', href: '#approach', id: 'approach' },
   { label: 'About', href: '#about', id: 'about' },
   { label: 'Contact', href: '#contact', id: 'contact' },
+  { label: 'Claude setup', href: '/claude-setup/', id: 'claude-setup' },
 ]
 
 export const footerLinks = [
@@ -54,4 +55,5 @@ export const footerLinks = [
   { label: 'Approach', href: '#approach' },
   { label: 'About', href: '#about' },
   { label: 'FAQ', href: '#faq' },
+  { label: 'Claude setup', href: '/claude-setup/' },
 ]
