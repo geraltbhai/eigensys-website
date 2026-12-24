@@ -10,14 +10,14 @@
 
 export const offer = {
   oneLiner:
-    'You explain the same job to Claude every week. We turn it into one command that does it the same way every time, with the numbers checked by code before you see them.',
+    'You explain the same job to Claude every week. We turn it into one command that does it the same way every time, with code doing the sums and checking the key figures before you see them.',
   priceFirst: '$150',
   priceAfter: '$300',
   firstClients: 'the first two clients',
   turnaround: '5 days',
   peerlist: 'https://peerlist.io/geraltbhai',
   demoZip: `${import.meta.env.BASE_URL}demo/eigensys-weekly-report-demo.zip`,
-  demoZipSize: '64 KB',
+  demoZipSize: '65 KB',
   independence: 'EigenSys is independent and not affiliated with Anthropic.',
 }
 
@@ -87,14 +87,16 @@ export const steps = [
 
 export const demo = {
   checks: [
-    'Every money amount, percentage and multiplier comes from the numbers script',
+    'Every money amount, percentage, multiplier and count of 100+ matches a figure the script computed',
     '"Up" and "down" match the sign of each change',
     "Last week's figure isn't passed off as this week's",
     'The table holds the right values in the right cells',
     'No banned phrases, no forecasts, no missing sections',
     'The original exports are byte-for-byte unchanged',
   ],
-  passLine: 'PASS: report.md (every number matches metrics.json; sources unchanged)',
+  passLine: 'PASS: report.md (checked figures match metrics.json; sources unchanged)',
+  limits:
+    "What it doesn't check: which campaign or metric a figure is attached to, counts under 100, or numbers written as words. A person still reads every report.",
   results: [
     { week: 'Nov 9–15', draft: 'PASS', sent: 'PASS', found: '' },
     { week: 'Nov 16–22', draft: 'PASS', sent: 'FAIL', found: 'Cost per conversion written as $15.43; it was $15.34' },

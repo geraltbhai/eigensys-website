@@ -344,7 +344,7 @@ function Demo() {
           index="04"
           label="Demo"
           title="See it on a made-up client."
-          description="Acme Coffee Co. isn't a real client, and none of these numbers are real. We generated seven weeks of ad exports for it and built the skill an agency would get: Claude writes the weekly update, and a script checks every number before anyone sees it."
+          description="Acme Coffee Co. isn't a real client, and none of these numbers are real. We generated seven weeks of ad exports for it and built the skill an agency would get: Claude writes the weekly update, and a script checks its money amounts, percentages and ratios against the computed figures before anyone sees it."
         >
           <Reveal delay={0.1}>
             <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-accent-line bg-paper px-3 py-1.5 font-mono text-[0.6875rem] tracking-[0.06em] text-accent-text uppercase">
@@ -373,6 +373,7 @@ function Demo() {
                   </li>
                 ))}
               </ul>
+              <p className="mt-4 text-[0.8125rem] leading-relaxed text-graphite">{demo.limits}</p>
               <pre className="mt-6 overflow-x-auto rounded-lg border border-line bg-void px-4 py-3 font-mono text-[0.72rem] leading-relaxed whitespace-pre-wrap text-chalk">
                 <span className="text-accent">$</span> python3 check_report.py out/2026-W51/report.md …{'\n'}
                 <span className="text-accent">{demo.passLine}</span>
@@ -421,7 +422,7 @@ function Demo() {
                 Download the demo (zip, {offer.demoZipSize})
               </a>
               <p className="mt-2 text-[0.78rem] leading-relaxed text-ash">
-                The skill, the scripts, the made-up data and 23 tests of the checker.
+                The skill, the scripts, the made-up data, 23 tests of the checker and the 9 cases it misses or wrongly rejects.
               </p>
             </Reveal>
           </div>
