@@ -11,8 +11,8 @@
 export const offer = {
   oneLiner:
     'You explain the same job to Claude every week. We turn it into one command that does it the same way every time, with code doing the sums and checking the key figures before you see them.',
-  priceFirst: '$150',
-  priceAfter: '$300',
+  priceFirst: '$39',
+  priceAfter: '$49',
   firstClients: 'the first two clients',
   turnaround: '5 days',
   peerlist: 'https://peerlist.io/geraltbhai',
@@ -23,7 +23,7 @@ export const offer = {
 
 export const heroMeta = [
   { label: 'For', value: 'Agencies of 2–20 people on Claude' },
-  { label: 'Price', value: '$150 for the first two clients' },
+  { label: 'Price', value: '$39 for the first two clients' },
   { label: 'Turnaround', value: '5 days, no call needed' },
 ]
 
@@ -37,7 +37,7 @@ export const fit = {
     'A one-off job',
     'No past examples to test against',
     'You want it to send or publish on its own',
-    'A budget under $100',
+    'A budget under $30',
   ],
 }
 
