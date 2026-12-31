@@ -440,7 +440,76 @@ export function CadVisual() {
   )
 }
 
+/* ---------------------------------------------------------------- */
+/* Order-at-Risk — specialists report, a person decides              */
+/* ---------------------------------------------------------------- */
+export function DecisionVisual() {
+  const reports = [
+    { agent: 'Sales', text: '240 pallets due Friday, 16:00' },
+    { agent: 'Quality', text: '2 lots passed, 1 on hold' },
+    { agent: 'Stock', text: '150 pallets free to ship' },
+    { agent: 'Production', text: '60 more by Friday noon' },
+    { agent: 'Buying', text: 'Packaging now arrives Saturday' },
+  ]
+  const options = [
+    { label: 'Use the backup supplier', owner: 'Buyer' },
+    { label: 'Split the shipment', owner: 'Sales' },
+    { label: 'Move the date', owner: 'Sales' },
+  ]
+
+  return (
+    <div className="flex flex-col gap-3 px-4 sm:px-6">
+      <div className="rounded-xl border border-line bg-paper p-4 sm:p-5">
+        <div className="mb-3 flex items-center justify-between gap-3">
+          <span className="eyebrow">Agent activity</span>
+          <span className="font-mono text-[0.6875rem] text-ash">read-only</span>
+        </div>
+        <ul className="divide-y divide-line">
+          {reports.map((report, i) => (
+            <motion.li
+              key={report.agent}
+              initial={{ opacity: 0, y: 6 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={inView}
+              transition={{ duration: 0.45, delay: 0.12 * i, ease }}
+              className="grid grid-cols-[5.5rem_1fr] gap-3 py-2 text-[0.8125rem]"
+            >
+              <span className="font-mono text-[0.6875rem] leading-5 text-ash">{report.agent}</span>
+              <span className="text-charcoal">{report.text}</span>
+            </motion.li>
+          ))}
+        </ul>
+      </div>
+
+      <motion.div
+        initial={{ opacity: 0, y: 8 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={inView}
+        transition={{ duration: 0.5, delay: 0.7, ease }}
+        className="rounded-xl border border-line-strong bg-paper p-4 sm:p-5"
+      >
+        <p className="eyebrow">Decision needed</p>
+        <p className="mt-2 text-lg font-medium tracking-[-0.015em] text-ink">210 pallets on time, 30 short</p>
+        <ul className="mt-3 space-y-2">
+          {options.map((option, i) => (
+            <li
+              key={option.label}
+              className={`flex items-center justify-between gap-3 rounded-lg border px-3 py-2 text-[0.8125rem] ${
+                i === 0 ? 'border-accent' : 'border-line'
+              }`}
+            >
+              <span className="text-ink">{option.label}</span>
+              <span className="shrink-0 font-mono text-[0.6875rem] text-ash">{option.owner} approves</span>
+            </li>
+          ))}
+        </ul>
+      </motion.div>
+    </div>
+  )
+}
+
 export const visuals = {
+  decision: DecisionVisual,
   citations: CitationsVisual,
   terminal: TerminalVisual,
   graph: GraphVisual,

@@ -16,6 +16,7 @@ const legend = [
 ]
 
 const captions = {
+  decision: 'One decision · illustrative data',
   citations: 'Cited answer stream · illustrative data',
   terminal: 'CLI report · sample repository',
   graph: 'Control flow · LangGraph',

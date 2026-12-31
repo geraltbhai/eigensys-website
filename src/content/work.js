@@ -13,6 +13,30 @@
 
 export const featuredWork = [
   {
+    id: 'order-agents',
+    title: 'Order-at-Risk Agents',
+    kind: 'R&D',
+    year: '2026',
+    domain: 'Automation',
+    summary:
+      'A team of AI agents inside an ERP that spots an order about to miss its date and brings a person one decision.',
+    problem:
+      'A supplier slips or a batch fails inspection, and the answer to "what can we still ship?" is split across five departments. Someone pieces it together by phone while the clock runs.',
+    built: [
+      'A lead agent that decides whom to ask next, and five specialists for sales, quality, stock, production and buying, each limited to its own read-only tools.',
+      'A dashboard inside the ERP itself: what ships on time, what is short, and the options with their cost and who may approve them.',
+      'Checks on every handoff. A figure that no record supports goes back to the agent, and repeated failures stop the run.',
+      'A fixed-rules engine that works the same case, so each AI answer can be marked and the page still works when the model is offline.',
+    ],
+    facts: [
+      ['Status', 'Working prototype, invented data'],
+      ['Agents', '1 lead, 5 specialists'],
+      ['Writes', 'One draft, after approval'],
+    ],
+    stack: ['Claude', 'AI Agents', 'Python', 'FastAPI', 'JavaScript', 'ERP REST API'],
+    visual: 'decision',
+  },
+  {
     id: 'talentlens',
     title: 'TalentLens',
     kind: 'Product',
